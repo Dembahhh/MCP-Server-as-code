@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "m365-sharepoint": {
+      "command": "node",
+      "args": ["c:\\Users\\demba\\Desktop\\M365connect\\M365-custom-MCP\\build\\index.js"],
+      "env": {
+        "AZURE_TENANT_ID": "your-tenant-id-from-azure-portal",
+        "AZURE_CLIENT_ID": "your-client-id-from-app-registration",
+        "AZURE_CLIENT_SECRET": "your-client-secret",
+        "GRAPH_API_URL": "https://graph.microsoft.com/v1.0",
+        "LOG_LEVEL": "INFO"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "c:\\Users\\demba\\Desktop\\M365connect"]
+    },
+    "github": {
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer YOUR_GITHUB_TOKEN_HERE"
+      }
+    }
+  },
+  "globalShortcut": "Ctrl+Space"
+}
