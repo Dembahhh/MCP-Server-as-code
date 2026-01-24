@@ -24,24 +24,6 @@ class M365Auth:
             client_credential=self.client_secret
         )
     
-   # async def get_access_token(self, scopes: list[str]) -> str:
-    #    """Get OAuth access token for Microsoft Graph API"""
-     #   try:
-      #      result = self.app.acquire_token_silent(scopes, account=None)
-            
-       #     if not result:
-        #        result = self.app.acquire_token_for_client(scopes=scopes)
-            
-         #   if "access_token" in result:
-          #      logger.info("Access token acquired successfully")
-           #     return result["access_token"]
-            
-            #raise Exception(f"Authentication failed: {result.get('error_description')}")
-        
-       # except Exception as e:
-        #    logger.error(f"Token acquisition failed: {str(e)}")
-         #   raise
-
     def get_access_token(self, scopes: list[str]) -> str:
         """Get OAuth access token for Microsoft Graph API"""
         try:
